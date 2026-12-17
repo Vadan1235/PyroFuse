@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+torch
+torchvision
+scikit-learn
+xgboost
+joblib
+pandas
+pillow
+requests
