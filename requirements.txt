@@ -1,5 +1,5 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-streamlit
+streamlit>=1.51.0
 torch
 torchvision
 scikit-learn
@@ -8,3 +8,5 @@ joblib
 pandas
 pillow
 requests
+folium
+streamlit-folium
